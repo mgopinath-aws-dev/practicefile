@@ -1,0 +1,17 @@
+name: Auto Workflow
+
+on:
+  push:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Get my code
+        uses: actions/checkout@v4
+
+      - name: Show my files
+        run: ls -la
+
+      - name: Say hello
+        run: echo "Workflow started automatically!"
